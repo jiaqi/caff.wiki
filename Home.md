@@ -4,4 +4,8 @@ The conversion framework covers typical character - object conversion such as pr
 
 The formatting library focuses on several common text format such as CSV, fix-length and delimiter based syntax.
 
+# Reference
 [Maven doc](http://dist.cyclopsgroup.org/projects/caff)
+
+# Development guide
+Please follow [Google style guide](https://github.com/google/styleguide) when making a code change.
